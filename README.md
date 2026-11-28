@@ -11,7 +11,7 @@ I'm a high school senior preparing for Computer Science in college. I am current
 - **Tools:** Git, GitHub, VSCode
 
 ### 🚀 Featured Projects
-- 👟 **[Shoe Price Tracker](https://github.com/john-fafunmi/shoe-price-tracker):**
+- 👟 **[Shoe Price Tracker](https://github.com/john-fafunmi/shoe-price-tracker):** 
 - 🏦 **[Python Banking System](https://github.com/john-fafunmi/python-banking-system):** An advanced OOP terminal application featuring multi-class composition, state mutation, balance validation, and immutable transaction audit logging.
 - ⚔️ **[Python RPG Battle Simulator](https://github.com/john-fafunmi/rpg-game-simulator):** A turn-based command-line RPG built to master encapsulation, `@property` health validation setters, dynamic weapon lookups, and randomized combat mechanics.
 - 📚 **[Python Library Manager](https://github.com/john-fafunmi/python-library-manager):** A procedural CRUD-focused CLI tool managing book inventory, author metadata, and borrowing states using structured dictionaries and sets.
