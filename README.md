@@ -7,7 +7,7 @@ I'm a high school senior preparing for Computer Science in college. I am current
 
 ### 🛠️ Languages & Tools
 - **Languages:** Python, SQL
-- **Concepts:** Object-Oriented Programming (OOP), Composition, Data Structures, CLI Application Architecture, Queries
+- **Concepts:** Object-Oriented Programming (OOP), Data Structures, CLI Application Architecture, Queries
 - **Tools:** Git, GitHub, VSCode
 
 ### 🚀 Featured Projects
