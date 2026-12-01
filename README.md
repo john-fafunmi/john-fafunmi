@@ -3,7 +3,7 @@
 I'm a high school senior preparing for Computer Science in college. I am currently focusing on mastering core software and data engineering fundamentals.
 
 ### 🎯Goal
-- To become a data engineer then transition to becoming a machine learning engineer.
+- To become a Data Engineer then transition to becoming a Machine Learning Engineer.
 
 ### 🛠️ Languages & Tools
 - **Languages:** Python, SQL
